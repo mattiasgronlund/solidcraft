@@ -1,0 +1,2555 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "solidcraft#23764: the corner cell",
+   "width": 1280,
+   "height": 1010,
+   "units": "Points",
+   "backgroundContents": "white",
+   "created": 1795867200
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 0,
+   "y": 0,
+   "width": 1280,
+   "height": 1010
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$1.id",
+   "color": "#ffffff"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$1.id",
+   "none": true
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 50,
+   "text": "The field path loses a touch at a patch's corner",
+   "size": 20,
+   "font": "Helvetica",
+   "style": "Bold",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$4.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 76,
+   "text": "One bicubic patch of the dish A, on its parameters (s, t). The field is g = f(A(s, t)), with f the lid's fitted degree-4 form. Exactly, g ≥ 0, and it is zero only at",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$6.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 92,
+   "text": "the touch, where its gradient is zero too. Each run traced the whole patch as one cell. The squares are to scale in (s, t), and g's scale is 1.",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$8.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 140,
+   "text": "Route 1: the touch at corner (0, 0), rise 38 mm. An arc is traced about the corner, then dropped.",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Bold",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$10.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 560.0,
+   "y": 180.0,
+   "width": 280.0,
+   "height": 280.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$12.id",
+   "color": "#f0f0f0"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$12.id",
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 390.0000 L 561.1453 390.0107 L 562.2903 390.0427 L 563.4347 390.0962 L 564.5782 390.1709 L 565.7205 390.2669 L 566.8612 390.3841 L 568.0001 390.5224 L 569.1368 390.6818 L 570.2711 390.8622 L 571.4027 391.0635 L 572.5312 391.2854 L 573.6563 391.5280 L 574.7778 391.7911 L 575.8953 392.0744 L 577.0086 392.3779 L 578.1173 392.7014 L 579.2212 393.0447 L 580.3199 393.4076 L 581.4132 393.7898 L 582.5008 394.1913 L 583.5823 394.6117 L 584.6575 395.0508 L 585.7261 395.5084 L 586.7878 395.9842 L 587.8424 396.4781 L 588.8895 396.9897 L 589.9289 397.5187 L 590.9602 398.0650 L 591.9833 398.6282 L 592.9978 399.2080 L 594.0034 399.8043 L 595.0000 400.4165 L 595.9872 401.0446 L 596.9647 401.6882 L 597.9324 402.3469 L 598.8899 403.0206 L 599.8370 403.7088 L 600.7734 404.4114 L 601.6990 405.1279 L 602.6133 405.8581 L 603.5162 406.6017 L 604.4075 407.3584 L 605.2869 408.1278 L 606.1542 408.9097 L 607.0091 409.7038 L 607.8515 410.5097 L 608.6810 411.3272 L 609.4975 412.1560 L 610.3007 412.9957 L 611.0905 413.8460 L 611.8666 414.7068 L 612.6288 415.5776 L 613.3769 416.4582 L 614.1107 417.3483 L 614.8301 418.2477 L 615.5347 419.1559 L 616.2245 420.0729 L 616.8993 420.9982 L 617.5588 421.9317 L 618.2029 422.8730 L 618.8314 423.8219 L 619.4442 424.7781 L 620.0410 425.7414 L 620.6218 426.7115 L 621.1863 427.6881 L 621.7345 428.6711 L 622.2661 429.6601 L 622.7811 430.6550 L 623.2793 431.6555 L 623.7605 432.6614 L 624.2246 433.6723 L 624.6716 434.6882 L 625.1012 435.7088 L 625.5134 436.7338 L 625.9081 437.7631 L 626.2851 438.7964 L 626.6444 439.8335 L 626.9858 440.8743 L 627.3093 441.9184 L 627.6148 442.9657 L 627.9022 444.0161 L 628.1714 445.0692 L 628.4223 446.1249 L 628.6550 447.1831 L 628.8692 448.2434 L 629.0650 449.3058 L 629.2424 450.3700 L 629.4011 451.4359 L 629.5413 452.5032 L 629.6629 453.5719 L 629.7659 454.6415 L 629.8501 455.7121 L 629.9157 456.7835 L 629.9625 457.8554 L 629.9906 458.9276 L 630.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$15.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$15.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$15.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 320.0000 L 562.2906 320.0293 L 564.5807 320.1171 L 566.8695 320.2632 L 569.1564 320.4675 L 571.4410 320.7296 L 573.7224 321.0491 L 576.0002 321.4254 L 578.2737 321.8581 L 580.5423 322.3463 L 582.8054 322.8894 L 585.0624 323.4865 L 587.3126 324.1367 L 589.5556 324.8390 L 591.7907 325.5925 L 594.0172 326.3960 L 596.2347 327.2483 L 598.4424 328.1484 L 600.6399 329.0948 L 602.8264 330.0865 L 605.0015 331.1220 L 607.1646 332.2001 L 609.3150 333.3194 L 611.4522 334.4786 L 613.5757 335.6762 L 615.6848 336.9109 L 617.7790 338.1813 L 619.8577 339.4860 L 621.9204 340.8236 L 623.9665 342.1927 L 625.9955 343.5921 L 628.0069 345.0204 L 630.0000 346.4761 L 631.9744 347.9581 L 633.9295 349.4651 L 635.8648 350.9958 L 637.7798 352.5490 L 639.6740 354.1234 L 641.5469 355.7181 L 643.3979 357.3317 L 645.2266 358.9633 L 647.0325 360.6118 L 648.8151 362.2761 L 650.5739 363.9553 L 652.3084 365.6485 L 654.0183 367.3546 L 655.7029 369.0729 L 657.3620 370.8026 L 658.9949 372.5427 L 660.6014 374.2926 L 662.1810 376.0515 L 663.7332 377.8188 L 665.2576 379.5937 L 666.7538 381.3757 L 668.2215 383.1641 L 669.6601 384.9585 L 671.0695 386.7582 L 672.4491 388.5628 L 673.7985 390.3718 L 675.1176 392.1848 L 676.4057 394.0014 L 677.6628 395.8212 L 678.8883 397.6437 L 680.0820 399.4688 L 681.2436 401.2960 L 682.3726 403.1252 L 683.4690 404.9560 L 684.5323 406.7882 L 685.5622 408.6215 L 686.5585 410.4559 L 687.5209 412.2910 L 688.4492 414.1267 L 689.3431 415.9629 L 690.2024 417.7994 L 691.0268 419.6362 L 691.8162 421.4731 L 692.5702 423.3099 L 693.2888 425.1468 L 693.9716 426.9835 L 694.6187 428.8200 L 695.2296 430.6563 L 695.8044 432.4923 L 696.3428 434.3281 L 696.8447 436.1635 L 697.3099 437.9986 L 697.7384 439.8334 L 698.1301 441.6679 L 698.4847 443.5021 L 698.8023 445.3360 L 699.0827 447.1697 L 699.3259 449.0030 L 699.5317 450.8362 L 699.7002 452.6692 L 699.8314 454.5020 L 699.9250 456.3348 L 699.9813 458.1674 L 700.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$19.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$19.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$19.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 250.0000 L 563.4360 250.0637 L 566.8710 250.2545 L 570.3042 250.5718 L 573.7347 251.0146 L 577.1614 251.5814 L 580.5836 252.2703 L 584.0003 253.0793 L 587.4105 254.0056 L 590.8134 255.0465 L 594.2080 256.1988 L 597.5935 257.4590 L 600.9690 258.8234 L 604.3334 260.2882 L 607.6860 261.8493 L 611.0258 263.5025 L 614.3520 265.2434 L 617.6636 267.0678 L 620.9598 268.9710 L 624.2396 270.9486 L 627.5023 272.9962 L 630.7469 275.1094 L 633.9725 277.2836 L 637.1783 279.5146 L 640.3635 281.7982 L 643.5272 284.1303 L 646.6685 286.5067 L 649.7866 288.9237 L 652.8806 291.3774 L 655.9498 293.8643 L 658.9933 296.3810 L 662.0103 298.9241 L 665.0000 301.4906 L 667.9616 304.0775 L 670.8942 306.6820 L 673.7972 309.3014 L 676.6697 311.9333 L 679.5110 314.5754 L 682.3203 317.2254 L 685.0969 319.8815 L 687.8399 322.5417 L 690.5487 325.2044 L 693.2226 327.8678 L 695.8608 330.5306 L 698.4626 333.1914 L 701.0274 335.8490 L 703.5544 338.5022 L 706.0430 341.1502 L 708.4924 343.7920 L 710.9021 346.4267 L 713.2715 349.0537 L 715.5997 351.6724 L 717.8864 354.2821 L 720.1307 356.8825 L 722.3322 359.4731 L 724.4902 362.0535 L 726.6042 364.6235 L 728.6736 367.1830 L 730.6978 369.7316 L 732.6763 372.2693 L 734.6086 374.7960 L 736.4942 377.3117 L 738.3325 379.8164 L 740.1230 382.3101 L 741.8653 384.7929 L 743.5590 387.2649 L 745.2035 389.7263 L 746.7984 392.1772 L 748.3433 394.6178 L 749.8378 397.0483 L 751.2814 399.4689 L 752.6738 401.8800 L 754.0147 404.2817 L 755.3036 406.6743 L 756.5402 409.0582 L 757.7243 411.4336 L 758.8553 413.8008 L 759.9332 416.1603 L 760.9575 418.5123 L 761.9280 420.8572 L 762.8444 423.1953 L 763.7066 425.5270 L 764.5142 427.8528 L 765.2670 430.1728 L 765.9649 432.4877 L 766.6077 434.7976 L 767.1951 437.1031 L 767.7271 439.4045 L 768.2034 441.7022 L 768.6240 443.9966 L 768.9888 446.2882 L 769.2976 448.5772 L 769.5504 450.8643 L 769.7470 453.1496 L 769.8876 455.4338 L 769.9719 457.7171 L 770.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$23.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$23.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$23.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 180.0000 L 564.5813 180.1218 L 569.1613 180.4863 L 573.7389 181.0917 L 578.3129 181.9344 L 582.8819 183.0098 L 587.4448 184.3121 L 592.0004 185.8341 L 596.5473 187.5680 L 601.0845 189.5048 L 605.6107 191.6349 L 610.1247 193.9481 L 614.6253 196.4337 L 619.1112 199.0804 L 623.5814 201.8771 L 628.0345 204.8123 L 632.4693 207.8745 L 636.8848 211.0525 L 641.2797 214.3352 L 645.6528 217.7116 L 650.0031 221.1713 L 654.3292 224.7043 L 658.6300 228.3009 L 662.9045 231.9519 L 667.1514 235.6488 L 671.3696 239.3834 L 675.5580 243.1480 L 679.7154 246.9358 L 683.8408 250.7401 L 687.9331 254.5550 L 691.9911 258.3749 L 696.0138 262.1949 L 700.0000 266.0103 L 703.9488 269.8172 L 707.8590 273.6117 L 711.7296 277.3907 L 715.5597 281.1512 L 719.3480 284.8906 L 723.0938 288.6068 L 726.7958 292.2977 L 730.4532 295.9617 L 734.0650 299.5974 L 737.6301 303.2035 L 741.1477 306.7793 L 744.6168 310.3238 L 748.0365 313.8364 L 751.4058 317.3169 L 754.7239 320.7648 L 757.9899 324.1800 L 761.2029 327.5626 L 764.3619 330.9125 L 767.4663 334.2299 L 770.5151 337.5152 L 773.5076 340.7686 L 776.4429 343.9905 L 779.3203 347.1814 L 782.1389 350.3418 L 784.8981 353.4722 L 787.5971 356.5733 L 790.2351 359.6457 L 792.8115 362.6900 L 795.3256 365.7070 L 797.7766 368.6973 L 800.1640 371.6616 L 802.4871 374.6008 L 804.7453 377.5155 L 806.9380 380.4066 L 809.0645 383.2748 L 811.1244 386.1209 L 813.1170 388.9456 L 815.0419 391.7498 L 816.8985 394.5342 L 818.6863 397.2997 L 820.4048 400.0470 L 822.0537 402.7770 L 823.6323 405.4903 L 825.1404 408.1878 L 826.5775 410.8703 L 827.9433 413.5385 L 829.2373 416.1933 L 830.4592 418.8354 L 831.6088 421.4655 L 832.6856 424.0845 L 833.6894 426.6931 L 834.6199 429.2921 L 835.4769 431.8821 L 836.2601 434.4641 L 836.9694 437.0386 L 837.6046 439.6066 L 838.1654 442.1686 L 838.6517 444.7255 L 839.0635 447.2780 L 839.4005 449.8268 L 839.6627 452.3726 L 839.8501 454.9163 L 839.9625 457.4585 L 840.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$27.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$27.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$27.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 460.0000 L 560.0000 180.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$31.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$31.id",
+   "color": "#999999"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$31.id",
+   "weight": 1.5,
+   "cap": "butt",
+   "join": "round",
+   "dash": [
+    7,
+    5
+   ],
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 447.3046 L 560.0000 180.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$35.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$35.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$35.id",
+   "weight": 3.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 456.8261 L 840.0000 456.8261",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$39.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$39.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$39.id",
+   "weight": 0.6,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 453.6523 L 840.0000 453.6523",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$43.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$43.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$43.id",
+   "weight": 0.6,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 450.4784 L 840.0000 450.4784",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$47.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$47.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$47.id",
+   "weight": 0.6,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 843.0000 447.3046 L 846.0000 447.3046 L 846.0000 460.0000 L 843.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$51.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$51.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$51.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 560.0,
+   "y": 172.0,
+   "text": "t = 1",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "center"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$55.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 840.0,
+   "y": 478.0,
+   "text": "s = 1",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "center"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$57.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 554.0,
+   "y": 454.0,
+   "width": 12,
+   "height": 12
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$59.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$59.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$59.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "miter",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 555.5,
+   "y": 455.5,
+   "width": 9.0,
+   "height": 9.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$63.id",
+   "color": "#1f6fb2"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$63.id",
+   "none": true
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 270.0,
+   "y": 220.0,
+   "width": 240.0,
+   "height": 240.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$66.id",
+   "color": "#f0f0f0"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$66.id",
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 270.0000 460.0000 L 316.6799 460.0000 L 316.6549 458.4727 L 316.5799 456.9470 L 316.4551 455.4246 L 316.2805 453.9071 L 316.0564 452.3961 L 315.7829 450.8932 L 315.4604 449.4001 L 315.0893 447.9184 L 314.6698 446.4496 L 314.2026 444.9953 L 313.6880 443.5570 L 313.1266 442.1364 L 312.5190 440.7349 L 311.8659 439.3540 L 311.1680 437.9953 L 310.4259 436.6601 L 309.6406 435.3499 L 308.8129 434.0661 L 307.9436 432.8100 L 307.0336 431.5831 L 306.0840 430.3866 L 305.0958 429.2218 L 304.0699 428.0900 L 303.0076 426.9924 L 301.9100 425.9301 L 300.7782 424.9042 L 299.6134 423.9160 L 298.4169 422.9664 L 297.1900 422.0564 L 295.9339 421.1871 L 294.6501 420.3594 L 293.3399 419.5741 L 292.0047 418.8320 L 290.6460 418.1341 L 289.2651 417.4810 L 287.8636 416.8734 L 286.4430 416.3120 L 285.0047 415.7974 L 283.5504 415.3302 L 282.0816 414.9107 L 280.5999 414.5396 L 279.1068 414.2171 L 277.6039 413.9436 L 276.0929 413.7195 L 274.5754 413.5449 L 273.0530 413.4201 L 271.5273 413.3451 L 270.0000 413.3201 L 270.0000 460.0000 Z",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$69.id",
+   "color": "#dce9f5"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$69.id",
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 316.6799 460.0000 L 316.6549 458.4727 L 316.5799 456.9470 L 316.4551 455.4246 L 316.2805 453.9071 L 316.0564 452.3961 L 315.7829 450.8932 L 315.4604 449.4001 L 315.0893 447.9184 L 314.6698 446.4496 L 314.2026 444.9953 L 313.6880 443.5570 L 313.1266 442.1364 L 312.5190 440.7349 L 311.8659 439.3540 L 311.1680 437.9953 L 310.4259 436.6601 L 309.6406 435.3499 L 308.8129 434.0661 L 307.9436 432.8100 L 307.0336 431.5831 L 306.0840 430.3866 L 305.0958 429.2218 L 304.0699 428.0900 L 303.0076 426.9924 L 301.9100 425.9301 L 300.7782 424.9042 L 299.6134 423.9160 L 298.4169 422.9664 L 297.1900 422.0564 L 295.9339 421.1871 L 294.6501 420.3594 L 293.3399 419.5741 L 292.0047 418.8320 L 290.6460 418.1341 L 289.2651 417.4810 L 287.8636 416.8734 L 286.4430 416.3120 L 285.0047 415.7974 L 283.5504 415.3302 L 282.0816 414.9107 L 280.5999 414.5396 L 279.1068 414.2171 L 277.6039 413.9436 L 276.0929 413.7195 L 274.5754 413.5449 L 273.0530 413.4201 L 271.5273 413.3451 L 270.0000 413.3201",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$72.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$72.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$72.id",
+   "weight": 2.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 313.179856,
+   "y": 456.5,
+   "width": 7.0,
+   "height": 7.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$76.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$76.id",
+   "none": true
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 299.50764272241156,
+   "y": 423.49235727758844,
+   "width": 7.0,
+   "height": 7.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$79.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$79.id",
+   "none": true
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 266.5,
+   "y": 409.820144,
+   "width": 7.0,
+   "height": 7.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$82.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$82.id",
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 503.6399 460.0000 L 503.6183 457.1597 L 503.5536 454.3200 L 503.4457 451.4816 L 503.2947 448.6452 L 503.1007 445.8114 L 502.8636 442.9808 L 502.5836 440.1542 L 502.2606 437.3322 L 501.8948 434.5155 L 501.4863 431.7046 L 501.0351 428.9002 L 500.5413 426.1030 L 500.0051 423.3136 L 499.4266 420.5327 L 498.8059 417.7610 L 498.1432 414.9989 L 497.4386 412.2473 L 496.6923 409.5066 L 495.9044 406.7777 L 495.0751 404.0610 L 494.2047 401.3572 L 493.2933 398.6670 L 492.3411 395.9909 L 491.3484 393.3296 L 490.3154 390.6837 L 489.2422 388.0537 L 488.1293 385.4404 L 486.9768 382.8443 L 485.7850 380.2660 L 484.5541 377.7061 L 483.2845 375.1652 L 481.9764 372.6439 L 480.6302 370.1428 L 479.2462 367.6624 L 477.8246 365.2033 L 476.3658 362.7661 L 474.8702 360.3513 L 473.3380 357.9595 L 471.7697 355.5913 L 470.1656 353.2472 L 468.5261 350.9277 L 466.8515 348.6334 L 465.1422 346.3648 L 463.3987 344.1224 L 461.6214 341.9068 L 459.8105 339.7184 L 457.9666 337.5578 L 456.0902 335.4255 L 454.1815 333.3219 L 452.2411 331.2476 L 450.2694 329.2029 L 448.2669 327.1885 L 446.2340 325.2047 L 444.1712 323.2521 L 442.0790 321.3310 L 439.9578 319.4419 L 437.8082 317.5852 L 435.6306 315.7614 L 433.4255 313.9709 L 431.1936 312.2142 L 428.9351 310.4915 L 426.6508 308.8033 L 424.3411 307.1501 L 422.0065 305.5321 L 419.6477 303.9498 L 417.2650 302.4035 L 414.8591 300.8935 L 412.4306 299.4203 L 409.9800 297.9842 L 407.5078 296.5854 L 405.0147 295.2244 L 402.5012 293.9014 L 399.9679 292.6168 L 397.4153 291.3708 L 394.8442 290.1637 L 392.2549 288.9958 L 389.6483 287.8673 L 387.0248 286.7787 L 384.3850 285.7299 L 381.7296 284.7215 L 379.0593 283.7534 L 376.3745 282.8261 L 373.6759 281.9396 L 370.9642 281.0943 L 368.2399 280.2902 L 365.5038 279.5277 L 362.7564 278.8067 L 359.9983 278.1276 L 357.2302 277.4905 L 354.4528 276.8955 L 351.6667 276.3428 L 348.8725 275.8325 L 346.0708 275.3647 L 343.2624 274.9394 L 340.4478 274.5570 L 337.6278 274.2173 L 334.8029 273.9205 L 331.9739 273.6666 L 329.1413 273.4558 L 326.3058 273.2880 L 323.4681 273.1633 L 320.6288 273.0817 L 317.7887 273.0433 L 314.9482 273.0480 L 312.1082 273.0959 L 309.2692 273.1869 L 306.4320 273.3211 L 303.5971 273.4983 L 300.7652 273.7186 L 297.9370 273.9819 L 295.1131 274.2881 L 292.2942 274.6372 L 289.4809 275.0290 L 286.6740 275.4636 L 283.8739 275.9407 L 281.0814 276.4604 L 278.2971 277.0224 L 275.5217 277.6266 L 272.7558 278.2730 L 270.0000 278.9612",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$85.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$85.id",
+   "color": "#999999"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$85.id",
+   "weight": 1.5,
+   "cap": "butt",
+   "join": "round",
+   "dash": [
+    7,
+    5
+   ],
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 265.5,
+   "y": 455.5,
+   "width": 9.0,
+   "height": 9.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$89.id",
+   "color": "#1f6fb2"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$89.id",
+   "none": true
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 270.0,
+   "y": 220.0,
+   "width": 240.0,
+   "height": 240.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$92.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$92.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$92.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "miter",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 554.0000 460.0000 L 510.0000 460.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$96.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$96.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$96.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 335,
+   "y": 372,
+   "text": "rounded zero set:",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$100.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 335,
+   "y": 387,
+   "text": "an arc of 3 points,",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$102.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 335,
+   "y": 402,
+   "text": "radius 3.9e-6 mm",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$104.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 333.0000 398.0000 L 306.0076 423.9924",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$106.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$106.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$106.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 262,
+   "y": 274.96123994067113,
+   "text": "link = 1.6e-5 mm about",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$110.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 262,
+   "y": 290.96123994067113,
+   "text": "the arc's first point",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$112.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 264.0000 278.9612 L 269.0000 278.9612",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$114.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$114.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$114.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 262,
+   "y": 452.0,
+   "text": "g < 0 in f64",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$118.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 264.0000 448.0000 L 288.0000 446.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$120.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$120.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$120.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 270.0,
+   "y": 480.0,
+   "text": "corner (0, 0), magnified 4 million times",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$124.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 530,
+   "y": 500.0,
+   "text": "Every point is within link of the first, so join_arcs's",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$126.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 530,
+   "y": 516.0,
+   "text": "last retain drops the arc as having no length.",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$128.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 548,
+   "y": 196.0,
+   "text": "valley (g_s = 0), found from t = 0.045 to 1 and proved clear of zero",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$130.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 548,
+   "y": 212.0,
+   "text": "exactly, the valley is the whole edge s = 0",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$132.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 551.0000 192.0000 L 558.0000 192.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$134.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$134.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$134.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 486.0,
+   "text": "the touch",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$138.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 502.0,
+   "text": "corner value −3.7e-16: inside CLEAR = 1e-14,",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$140.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 518.0,
+   "text": "zero by ssi's band, but read as negative",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$142.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 862.0,
+   "y": 456.0,
+   "text": "lines t from 0 to 0.045, swept:",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$144.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 862.0,
+   "y": 472.0,
+   "text": "g monotone along each; an arc where its ends",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$146.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 862.0,
+   "y": 488.0,
+   "text": "differ in sign, which is only for t < 4.1e-8",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$148.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 858.0,
+   "y": 264.0,
+   "text": "exact level sets of g",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$150.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 856.0000 262.0000 L 771.6800 335.2781",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$152.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$152.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$152.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 545,
+   "text": "Result: Ok, with no curve and no point.",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Bold",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$156.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 590,
+   "text": "Route 2: the touch at corner (1, 1), rise 19 mm, the patch turned 180°. No arc is traced.",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Bold",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$158.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "shape.rectangle",
+  "params": {
+   "x": 560.0,
+   "y": 625.0,
+   "width": 280.0,
+   "height": 280.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$160.id",
+   "color": "#f0f0f0"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$160.id",
+   "none": true
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 695.0000 L 838.8547 694.9893 L 837.7097 694.9573 L 836.5653 694.9038 L 835.4218 694.8291 L 834.2795 694.7331 L 833.1388 694.6159 L 831.9999 694.4776 L 830.8632 694.3182 L 829.7289 694.1378 L 828.5973 693.9365 L 827.4688 693.7146 L 826.3437 693.4720 L 825.2222 693.2089 L 824.1047 692.9256 L 822.9914 692.6221 L 821.8827 692.2986 L 820.7788 691.9553 L 819.6801 691.5924 L 818.5868 691.2102 L 817.4992 690.8087 L 816.4177 690.3883 L 815.3425 689.9492 L 814.2739 689.4916 L 813.2122 689.0158 L 812.1576 688.5219 L 811.1105 688.0103 L 810.0711 687.4813 L 809.0398 686.9350 L 808.0167 686.3718 L 807.0022 685.7920 L 805.9966 685.1957 L 805.0000 684.5835 L 804.0128 683.9554 L 803.0353 683.3118 L 802.0676 682.6531 L 801.1101 681.9794 L 800.1630 681.2912 L 799.2266 680.5886 L 798.3010 679.8721 L 797.3867 679.1419 L 796.4838 678.3983 L 795.5925 677.6416 L 794.7131 676.8722 L 793.8458 676.0903 L 792.9909 675.2962 L 792.1485 674.4903 L 791.3190 673.6728 L 790.5025 672.8440 L 789.6993 672.0043 L 788.9095 671.1540 L 788.1334 670.2932 L 787.3712 669.4224 L 786.6231 668.5418 L 785.8893 667.6517 L 785.1699 666.7523 L 784.4653 665.8441 L 783.7755 664.9271 L 783.1007 664.0018 L 782.4412 663.0683 L 781.7971 662.1270 L 781.1686 661.1781 L 780.5558 660.2219 L 779.9590 659.2586 L 779.3782 658.2885 L 778.8137 657.3119 L 778.2655 656.3289 L 777.7339 655.3399 L 777.2189 654.3450 L 776.7207 653.3445 L 776.2395 652.3386 L 775.7754 651.3277 L 775.3284 650.3118 L 774.8988 649.2912 L 774.4866 648.2662 L 774.0919 647.2369 L 773.7149 646.2036 L 773.3556 645.1665 L 773.0142 644.1257 L 772.6907 643.0816 L 772.3852 642.0343 L 772.0978 640.9839 L 771.8286 639.9308 L 771.5777 638.8751 L 771.3450 637.8169 L 771.1308 636.7566 L 770.9350 635.6942 L 770.7576 634.6300 L 770.5989 633.5641 L 770.4587 632.4968 L 770.3371 631.4281 L 770.2341 630.3585 L 770.1499 629.2879 L 770.0843 628.2165 L 770.0375 627.1446 L 770.0094 626.0724 L 770.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$163.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$163.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$163.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 765.0000 L 837.7094 764.9707 L 835.4193 764.8829 L 833.1305 764.7368 L 830.8436 764.5325 L 828.5590 764.2704 L 826.2776 763.9509 L 823.9998 763.5746 L 821.7263 763.1419 L 819.4577 762.6537 L 817.1946 762.1106 L 814.9376 761.5135 L 812.6874 760.8633 L 810.4444 760.1610 L 808.2093 759.4075 L 805.9828 758.6040 L 803.7653 757.7517 L 801.5576 756.8516 L 799.3601 755.9052 L 797.1736 754.9135 L 794.9985 753.8780 L 792.8354 752.7999 L 790.6850 751.6806 L 788.5478 750.5214 L 786.4243 749.3238 L 784.3152 748.0891 L 782.2210 746.8187 L 780.1423 745.5140 L 778.0796 744.1764 L 776.0335 742.8073 L 774.0045 741.4079 L 771.9931 739.9796 L 770.0000 738.5239 L 768.0256 737.0419 L 766.0705 735.5349 L 764.1352 734.0042 L 762.2202 732.4510 L 760.3260 730.8766 L 758.4531 729.2819 L 756.6021 727.6683 L 754.7734 726.0367 L 752.9675 724.3882 L 751.1849 722.7239 L 749.4261 721.0447 L 747.6916 719.3515 L 745.9817 717.6454 L 744.2971 715.9271 L 742.6380 714.1974 L 741.0051 712.4573 L 739.3986 710.7074 L 737.8190 708.9485 L 736.2668 707.1812 L 734.7424 705.4063 L 733.2462 703.6243 L 731.7785 701.8359 L 730.3399 700.0415 L 728.9305 698.2418 L 727.5509 696.4372 L 726.2015 694.6282 L 724.8824 692.8152 L 723.5943 690.9986 L 722.3372 689.1788 L 721.1117 687.3563 L 719.9180 685.5312 L 718.7564 683.7040 L 717.6274 681.8748 L 716.5310 680.0440 L 715.4677 678.2118 L 714.4378 676.3785 L 713.4415 674.5441 L 712.4791 672.7090 L 711.5508 670.8733 L 710.6569 669.0371 L 709.7976 667.2006 L 708.9732 665.3638 L 708.1838 663.5269 L 707.4298 661.6901 L 706.7112 659.8532 L 706.0284 658.0165 L 705.3813 656.1800 L 704.7704 654.3437 L 704.1956 652.5077 L 703.6572 650.6719 L 703.1553 648.8365 L 702.6901 647.0014 L 702.2616 645.1666 L 701.8699 643.3321 L 701.5153 641.4979 L 701.1977 639.6640 L 700.9173 637.8303 L 700.6741 635.9970 L 700.4683 634.1638 L 700.2998 632.3308 L 700.1686 630.4980 L 700.0750 628.6652 L 700.0187 626.8326 L 700.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$167.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$167.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$167.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 835.0000 L 836.5640 834.9363 L 833.1290 834.7455 L 829.6958 834.4282 L 826.2653 833.9854 L 822.8386 833.4186 L 819.4164 832.7297 L 815.9997 831.9207 L 812.5895 830.9944 L 809.1866 829.9535 L 805.7920 828.8012 L 802.4065 827.5410 L 799.0310 826.1766 L 795.6666 824.7118 L 792.3140 823.1507 L 788.9742 821.4975 L 785.6480 819.7566 L 782.3364 817.9322 L 779.0402 816.0290 L 775.7604 814.0514 L 772.4977 812.0038 L 769.2531 809.8906 L 766.0275 807.7164 L 762.8217 805.4854 L 759.6365 803.2018 L 756.4728 800.8697 L 753.3315 798.4933 L 750.2134 796.0763 L 747.1194 793.6226 L 744.0502 791.1357 L 741.0067 788.6190 L 737.9897 786.0759 L 735.0000 783.5094 L 732.0384 780.9225 L 729.1058 778.3180 L 726.2028 775.6986 L 723.3303 773.0667 L 720.4890 770.4246 L 717.6797 767.7746 L 714.9031 765.1185 L 712.1601 762.4583 L 709.4513 759.7956 L 706.7774 757.1322 L 704.1392 754.4694 L 701.5374 751.8086 L 698.9726 749.1510 L 696.4456 746.4978 L 693.9570 743.8498 L 691.5076 741.2080 L 689.0979 738.5733 L 686.7285 735.9463 L 684.4003 733.3276 L 682.1136 730.7179 L 679.8693 728.1175 L 677.6678 725.5269 L 675.5098 722.9465 L 673.3958 720.3765 L 671.3264 717.8170 L 669.3022 715.2684 L 667.3237 712.7307 L 665.3914 710.2040 L 663.5058 707.6883 L 661.6675 705.1836 L 659.8770 702.6899 L 658.1347 700.2071 L 656.4410 697.7351 L 654.7965 695.2737 L 653.2016 692.8228 L 651.6567 690.3822 L 650.1622 687.9517 L 648.7186 685.5311 L 647.3262 683.1200 L 645.9853 680.7183 L 644.6964 678.3257 L 643.4598 675.9418 L 642.2757 673.5664 L 641.1447 671.1992 L 640.0668 668.8397 L 639.0425 666.4877 L 638.0720 664.1428 L 637.1556 661.8047 L 636.2934 659.4730 L 635.4858 657.1472 L 634.7330 654.8272 L 634.0351 652.5123 L 633.3923 650.2024 L 632.8049 647.8969 L 632.2729 645.5955 L 631.7966 643.2978 L 631.3760 641.0034 L 631.0112 638.7118 L 630.7024 636.4228 L 630.4496 634.1357 L 630.2530 631.8504 L 630.1124 629.5662 L 630.0281 627.2829 L 630.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$171.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$171.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$171.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 905.0000 L 835.4187 904.8782 L 830.8387 904.5137 L 826.2611 903.9083 L 821.6871 903.0656 L 817.1181 901.9902 L 812.5552 900.6879 L 807.9996 899.1659 L 803.4527 897.4320 L 798.9155 895.4952 L 794.3893 893.3651 L 789.8753 891.0519 L 785.3747 888.5663 L 780.8888 885.9196 L 776.4186 883.1229 L 771.9655 880.1877 L 767.5307 877.1255 L 763.1152 873.9475 L 758.7203 870.6648 L 754.3472 867.2884 L 749.9969 863.8287 L 745.6708 860.2957 L 741.3700 856.6991 L 737.0955 853.0481 L 732.8486 849.3512 L 728.6304 845.6166 L 724.4420 841.8520 L 720.2846 838.0642 L 716.1592 834.2599 L 712.0669 830.4450 L 708.0089 826.6251 L 703.9862 822.8051 L 700.0000 818.9897 L 696.0512 815.1828 L 692.1410 811.3883 L 688.2704 807.6093 L 684.4403 803.8488 L 680.6520 800.1094 L 676.9062 796.3932 L 673.2042 792.7023 L 669.5468 789.0383 L 665.9350 785.4026 L 662.3699 781.7965 L 658.8523 778.2207 L 655.3832 774.6762 L 651.9635 771.1636 L 648.5942 767.6831 L 645.2761 764.2352 L 642.0101 760.8200 L 638.7971 757.4374 L 635.6381 754.0875 L 632.5337 750.7701 L 629.4849 747.4848 L 626.4924 744.2314 L 623.5571 741.0095 L 620.6797 737.8186 L 617.8611 734.6582 L 615.1019 731.5278 L 612.4029 728.4267 L 609.7649 725.3543 L 607.1885 722.3100 L 604.6744 719.2930 L 602.2234 716.3027 L 599.8360 713.3384 L 597.5129 710.3992 L 595.2547 707.4845 L 593.0620 704.5934 L 590.9355 701.7252 L 588.8756 698.8791 L 586.8830 696.0544 L 584.9581 693.2502 L 583.1015 690.4658 L 581.3137 687.7003 L 579.5952 684.9530 L 577.9463 682.2230 L 576.3677 679.5097 L 574.8596 676.8122 L 573.4225 674.1297 L 572.0567 671.4615 L 570.7627 668.8067 L 569.5408 666.1646 L 568.3912 663.5345 L 567.3144 660.9155 L 566.3106 658.3069 L 565.3801 655.7079 L 564.5231 653.1179 L 563.7399 650.5359 L 563.0306 647.9614 L 562.3954 645.3934 L 561.8346 642.8314 L 561.3483 640.2745 L 560.9365 637.7220 L 560.5995 635.1732 L 560.3373 632.6274 L 560.1499 630.0837 L 560.0375 627.5415 L 560.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$175.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$175.id",
+   "color": "#555555"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$175.id",
+   "weight": 1.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 849.0000 L 840.0000 849.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$179.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$179.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$179.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 793.0000 L 840.0000 793.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$183.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$183.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$183.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 737.0000 L 840.0000 737.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$187.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$187.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$187.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 681.0000 L 840.0000 681.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$191.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$191.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$191.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 560.0000 625.0000 L 840.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$195.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$195.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$195.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 905.0000 L 840.0000 625.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$199.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$199.id",
+   "color": "#999999"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$199.id",
+   "weight": 1.5,
+   "cap": "butt",
+   "join": "round",
+   "dash": [
+    7,
+    5
+   ],
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 840.0000 905.0000 L 840.0000 894.8525",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$203.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$203.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$203.id",
+   "weight": 3.0,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 854.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$207.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 845.0,
+   "y": 854.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$209.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 798.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$211.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 845.0,
+   "y": 798.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$213.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 742.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$215.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 845.0,
+   "y": 742.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$217.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 686.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$219.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 845.0,
+   "y": 686.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$221.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 556.0,
+   "y": 630.0,
+   "text": "+",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$223.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "shape.ellipse",
+  "params": {
+   "x": 835.5,
+   "y": 620.5,
+   "width": 9.0,
+   "height": 9.0
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$225.id",
+   "color": "#1f6fb2"
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$225.id",
+   "none": true
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 560.0,
+   "y": 923.0,
+   "text": "s = 0",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "center"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$228.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 840.0,
+   "y": 923.0,
+   "text": "s = 1",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "center"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$230.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 623.0,
+   "text": "the touch, at the end of line t = 1: a double zero",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$232.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 639.0,
+   "text": "corner value +1.7e-17: inside CLEAR = 1e-14,",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$234.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 655.0,
+   "text": "zero by ssi's band, but read as positive",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$236.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 867.0000 619.0000 L 845.0000 624.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$238.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$238.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$238.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 769.0,
+   "text": "exact valley: g_s = 0 on the whole edge s = 1",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$242.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 867.0000 765.0000 L 842.0000 765.0000",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$244.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$244.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$244.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 901.0,
+   "text": "valley found only for t from 0 to 0.036,",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$248.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 870.0,
+   "y": 917.0,
+   "text": "and proved clear of zero",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$250.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 867.0000 897.0000 L 843.0000 899.9263",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$252.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$252.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$252.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 538.0,
+   "y": 703.0,
+   "text": "lines t from 0.036 to 1, swept:",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$256.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 538.0,
+   "y": 719.0,
+   "text": "g > 0 at both ends of each (+), so",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$258.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 538.0,
+   "y": 735.0,
+   "text": "no sign change and no arc",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$260.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 538.0,
+   "y": 879.0,
+   "text": "exact level sets of g",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "right"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$262.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "path.create",
+  "params": {
+   "anchors": [],
+   "d": "M 540.0000 875.0000 L 754.3200 870.2569",
+   "closed": false
+  }
+ },
+ {
+  "command": "paint.setFill",
+  "params": {
+   "id": "$264.id",
+   "none": true
+  }
+ },
+ {
+  "command": "paint.setStroke",
+  "params": {
+   "id": "$264.id",
+   "color": "#000000"
+  }
+ },
+ {
+  "command": "stroke.set",
+  "params": {
+   "id": "$264.id",
+   "weight": 0.75,
+   "cap": "butt",
+   "join": "round",
+   "dash": null,
+   "startArrow": null,
+   "endArrow": null,
+   "arrowAlign": "tip"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 950,
+   "text": "Result: Ok, with no curve and no point.",
+   "size": 14,
+   "font": "Helvetica",
+   "style": "Bold",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$268.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.create",
+  "params": {
+   "x": 40,
+   "y": 985,
+   "text": "Neither route tests the corner as a zero. A cell's tests prove critical points inside it; one on the patch's edge or corner has no test of its own, so the sign of the rounding decides.",
+   "size": 12,
+   "font": "Helvetica",
+   "style": "Regular",
+   "color": "#000000",
+   "justify": "left"
+  }
+ },
+ {
+  "command": "text.setStyle",
+  "params": {
+   "id": "$270.id",
+   "fill": "#000000",
+   "stroke": "none"
+  }
+ },
+ {
+  "command": "text.fonts",
+  "params": {}
+ },
+ {
+  "command": "document.save",
+  "params": {
+   "path": "corner-cell.vectorcraft",
+   "format": "vectorcraft",
+   "compress": false,
+   "preview": false,
+   "pdfCompatible": false,
+   "modified": 1795867200
+  }
+ },
+ {
+  "command": "document.export",
+  "params": {
+   "path": "corner-cell.png",
+   "format": "png",
+   "scale": 1.5,
+   "background": "white",
+   "artboard": 0
+  }
+ }
+]
